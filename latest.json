@@ -1,5 +1,5 @@
 {
-   "notes" : "Channel (PFC) web copes drawn inside the flange thickness: the flange clearing cut now fires on every such cope, including a cope that meets the neighbouring part at a joint in a nest, and it stops at the end of the part instead of running on through the stock or into the next part. Update before cutting these parts.",
-   "url" : "https://github.com/kraftecheng/NC3-releases/releases/download/v4.1.7/NC3_Setup_4.1.7.exe",
-   "version" : "4.1.7"
+   "notes" : "SHS and RHS tubes: every rapid move between faces now takes one fixed route round the outside of the tube (via the top corner on the robot side). The torch turns only at a corner and faces the wall it travels beside, so it no longer cuts through the tube on the way to the underside cut. The approach to each end-cut half runs straight in from under/over or from the side (Process Settings, one setting per half). Between parts in the same window the torch stays at the current position for the outfeed instead of returning to the window centre. Also: block-out web cuts keep one wrist side for the whole cut, and at the block-out hold the robot waits for the operator to press Continue in NC3 instead of showing a pendant message. Update before cutting SHS/RHS.",
+   "url" : "https://github.com/kraftecheng/NC3-releases/releases/download/v4.1.8/NC3_Setup_4.1.8.exe",
+   "version" : "4.1.8"
 }
