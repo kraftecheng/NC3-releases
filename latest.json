@@ -1,5 +1,5 @@
 {
-   "notes" : "NEST and CONTROL can now have the same job open at the same time. CONTROL's Load screen opens on the job being cut. NEST marks the bar CONTROL has open as IN CONTROL and will not change it, picks up CONTROL's cut ticks within a few seconds, and locks a bar once all its parts are cut. Update NEST and CONTROL on every PC together: an older NEST overwrites CONTROL's cut ticks when it saves. Also since 4.1.8: a fume extractor setting (Always on, or Pulse) under Settings > Machine; saving cut status to the shared drive no longer freezes the screen; the manual function buttons hold the robot input for 1 s; block-out copes share one clearing across parts; lead-ins for cut-outs; actual cycle times in the cycle time panel; and Cell Clear is on the PROCESS tab of a fresh install.",
-   "url" : "https://github.com/kraftecheng/NC3-releases/releases/download/v4.1.10/NC3_Setup_4.1.10.exe",
-   "version" : "4.1.10"
+   "notes" : "Block Out copes that sat almost entirely inside the flange clearance band were being left uncut; they now cut with Block Out. On a nested bar, the end of a part that faces the next part now cuts its web the same way as the bar end (no extra cut back down the end face over the flange), and the flange clearing runs out to 5 mm short of the next part instead of stopping 30 mm past the part end. Cut-outs close to the flange no longer show circles on the toolpath line at the corners. Bandsaw mode nests the short parts first.",
+   "url" : "https://github.com/kraftecheng/NC3-releases/releases/download/v4.1.11/NC3_Setup_4.1.11.exe",
+   "version" : "4.1.11"
 }
