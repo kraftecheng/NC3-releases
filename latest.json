@@ -1,5 +1,5 @@
 {
-   "notes" : "Block Out copes that sat almost entirely inside the flange clearance band were being left uncut; they now cut with Block Out. On a nested bar, the end of a part that faces the next part now cuts its web the same way as the bar end (no extra cut back down the end face over the flange), and the flange clearing runs out to 5 mm short of the next part instead of stopping 30 mm past the part end. Cut-outs close to the flange no longer show circles on the toolpath line at the corners. Bandsaw mode nests the short parts first.",
-   "url" : "https://github.com/kraftecheng/NC3-releases/releases/download/v4.1.11/NC3_Setup_4.1.11.exe",
-   "version" : "4.1.11"
+   "notes" : "Block Out web cope cuts now hold the wrist across the beam (along Y) at both ends of the part, which clears the wrist limit errors on the copes at the far end; Settings has a switch for which side the wrist aims. SHS and RHS mitres: the bar is now positioned so the leaning torch sits midway between the conveyors instead of at the edge of its clearance, and the underside pierce on a mitre uses a steeper torch angle (new Pierce tilt cap setting, 30 degrees) to stop it blowing up the side wall. Pop marks: new Pop mark dwell setting (Settings - Toolpath - Markings, under the pop marks switch) for how long the torch sits on each pop. Cycle Start now warns, and offers to switch the plasma on, if the plasma is not powered. NEST: a part can be renamed from the parts list (Rename button or right-click).",
+   "url" : "https://github.com/kraftecheng/NC3-releases/releases/download/v4.1.12/NC3_Setup_4.1.12.exe",
+   "version" : "4.1.12"
 }
